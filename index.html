@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أنس حسام عكيلة – أعمالي</title>
+<meta name="claude:search" content="صفحة تجمع أعمال أنس حسام عكيلة في مكان واحد: أدواته الإلكترونية، كتبه المؤلفة، وسلاسله المرئية على يوتيوب. تصميم يشبه رفّ مكتبة علمية بألوان الحبر والعسل، مع روابط مباشرة وتواصل عبر واتساب وفيسبوك. معرض أعمال شخصي (بورتفوليو).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=Readex+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادئ، علمي، وقور
+   IDEA: رفّ مكتبة طالب علم — ثلاثة رفوف: أدوات، كتب، مرئيات
+   PICTURE: صور الأدوات وأغلفة الكتب نفسها
+   COLOUR/TYPE: ألوان فاتحة: كريمي وعسلي فاتح، حبر داكن للنص؛ Alexandria للعناوين + Readex Pro للنص
+   LAYOUT: رأس بالاسم والرف، ثم ثلاثة أقسام بطاقات، ثم تواصل */
+:root{color-scheme:light;--bg:#fffdf8;--card:#ffffff;--ink:#1f1a14;--mute:#6b6155;--line:#e8dfd0;--honey:#b5741c;--deep:#fbefd9;--soft:#fdf6ea}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Readex Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,sans-serif;font-weight:700;line-height:1.3;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--honey);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--deep),var(--soft));color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,560px) auto;justify-content:center;gap:clamp(24px,4vw,48px);align-items:center;padding-top:10px}
+.me{width:clamp(200px,26vw,290px);height:clamp(200px,26vw,290px);border-radius:50%;object-fit:cover;object-position:50% 40%;border:6px solid #fff;box-shadow:0 0 0 2px var(--honey),0 14px 30px rgba(150,110,50,.22);display:block}
+.hero h1{font-size:clamp(36px,5vw,52px);color:var(--ink)}
+.hero p{color:var(--mute);max-width:52ch;margin:14px 0 24px}
+.nav{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr;text-align:center}.me{order:-1;margin:0 auto}.hero p{margin-inline:auto}.nav{justify-content:center}}
+.nav a{text-decoration:none;padding:10px 18px;border:1px solid #e6cfa6;background:var(--card);border-radius:999px;min-height:44px;display:inline-flex;align-items:center;color:var(--ink)}
+.nav a:hover{background:var(--honey);color:#fff;border-color:var(--honey)}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>أنس حسام عكيلة</h1>
+      <p>معلّم القرآن الكريم وعلومه – غزة، فلسطين. هنا أجمع أدواتي الإلكترونية، وكتبي، وسلاسلي المرئية في مكان واحد.</p>
+      <nav class="nav">
+        <a href="#tools">الأدوات</a><a href="#books">الكتب</a><a href="#videos">المرئيات</a><a href="#contact">تواصل</a>
+      </nav>
+    </div>
+    <img class="me" src="img/anas.jpg" alt="أنس حسام عكيلة">
+  </div>
+</header>
+
+<style>
+.sec h2{font-size:clamp(30px,4vw,42px)}
+.sec .lead{color:var(--mute);margin:6px 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 18px rgba(150,110,50,.08)}
+.shot{display:block;margin:-22px -22px 6px;aspect-ratio:16/10;overflow:hidden;border-radius:14px 14px 0 0;border-bottom:1px solid var(--line);background:var(--soft)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s}
+.card:hover .shot img{transform:scale(1.03)}
+.cover{width:64px;height:90px;object-fit:cover;border-radius:3px 6px 6px 3px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.card h3{font-size:20px}
+.card p{margin:0;color:var(--mute);flex:1}
+.tag{align-self:flex-start;font-size:13px;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--honey) 16%,transparent);color:var(--honey);font-weight:600}
+.btn{align-self:flex-start;text-decoration:none;font-weight:600;background:var(--honey);color:#fff;padding:10px 20px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+.btn:hover{filter:brightness(1.08)}
+.soon{align-self:flex-start;font-size:14px;color:var(--mute);border:1px dashed var(--line);padding:9px 16px;border-radius:10px}
+.alt{background:var(--soft)}
+.book{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:start}
+.spine{height:96px;border-radius:4px 8px 8px 4px;background:var(--c);box-shadow:inset 6px 0 0 rgba(0,0,0,.18),0 4px 10px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;color:#fff;font-family:Alexandria,sans-serif;font-size:13px;writing-mode:vertical-rl;padding:6px}
+</style>
+<main>
+<section id="tools" class="band sec"><div class="wrap">
+  <h2>الأدوات</h2>
+  <p class="lead">أدوات مجانية لطلاب العلم والمعلّمين والأطفال.</p>
+  <div class="grid" id="toolsGrid"></div>
+</div></section>
+
+<section id="books" class="band sec alt"><div class="wrap">
+  <h2>الكتب</h2>
+  <p class="lead">مؤلفاتي في القراءات والتجويد وتعليم القرآن.</p>
+  <div class="grid" id="booksGrid"></div>
+</div></section>
+
+<section id="videos" class="band sec"><div class="wrap">
+  <h2>المرئيات</h2>
+  <p class="lead">سلاسل الدروس والدورات على يوتيوب.</p>
+  <div class="grid" id="videosGrid"></div>
+</div></section>
+</main>
+
+<style>
+.contact{background:var(--deep);color:var(--ink);text-align:center}
+.contact h2{font-size:clamp(28px,4vw,40px)}
+.contact p{color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+.links a{text-decoration:none;background:var(--honey);color:#fff;font-weight:600;padding:12px 22px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.links span{direction:ltr;unicode-bidi:isolate}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:18px;background:var(--deep);border-top:1px solid var(--line)}
+</style>
+<section id="contact" class="band contact"><div class="wrap">
+  <h2>تواصل معي</h2>
+  <p>للاستفسار أو الاقتراح أو الانضمام للحلقات.</p>
+  <div class="links">
+    <a href="https://wa.me/970597198376">واتساب <span>+970 597 198 376</span></a>
+    <a href="https://www.facebook.com/ANAS.AKEELA">فيسبوك</a>
+  </div>
+</div></section>
+<footer>أنس حسام عكيلة – غزة، فلسطين</footer>
+
+<script>
+{
+const tools=[
+ {t:"تِبيان – منصة القراءات",d:"أوجه القراءات السبع لكل آية، مع علوم القراءات والمكتبة والأكاديمية.",tag:"القراءات",u:"https://anasakeela.github.io/qiraat",i:"qiraat"},
+ {t:"تقويم",d:"مدقق لغوي عربي لملفات Word، يراجع الآيات على الرسم العثماني.",tag:"تدقيق لغوي",u:"https://anasakeela.github.io/taqweem",i:"taqweem"},
+ {t:"وسام",d:"شهادات شكر وتحفيز للطلاب المتميزين، لكل معلّمي القرآن.",tag:"للمعلّمين",u:"https://anasakeela.github.io/wisam",i:"wisam"},
+ {t:"تعلّم مع سمسوم وتوتة",d:"الحروف والأرقام والألوان والأشكال لأطفال الروضة، بالعربية والإنجليزية.",tag:"للأطفال",u:"https://anasakeela.github.io/samsoom-tota",i:"samsoom"},
+ {t:"موقع تبيان التعليمي",d:"موقع تعليم القرآن وتحفيظه للأعمار من 6 إلى 17 سنة.",tag:"تعليم القرآن",u:"https://tibyan-website.vercel.app",i:"tibyan"},
+ {t:"المسلم الصغير",d:"منصة لحفظ القرآن كاملاً في سبعة مستويات، بمتابعة المعلمين وأولياء الأمور.",tag:"منصة تعليمية",u:"https://anasakeela.github.io/al-muslim-al-saghir",i:"muslim"},
+ {t:"مُعين الباحث",d:"محاكي أسئلة لجنة المناقشة لرسائل الماجستير والدكتوراه.",tag:"للباحثين",u:"https://claude.ai/artifact/5hnr2GUYyXbz34JsWkycX7",i:"muin"}
+];
+const books=[
+ {t:"القول الأيسر في أصول قراءة الإمام أبي جعفر",d:"بروايتي ابن وردان وابن جماز من طريق الدرة المضية.",c:"#6b4423",i:"qawl"},
+ {t:"بغية الطلاب في ضبط وشرح متن تحفة الأطفال",d:"شرح تعليمي لتحفة الأطفال برواية حفص من طريق الشاطبية.",c:"#b5741c",i:"bughya",u:"https://anasakeela.github.io/qiraat/bughyat-al-tullab.pdf"},
+ {t:"تحفة المحفّظين فيما لا يسع معلم القرآن جهله",d:"مرجع جامع مختصر لمعلّم القرآن: تحفيظ وتجويد وتربية وإدارة.",c:"#8a5a2b",i:"tuhfat"},
+ {t:"إدارة الحلقات القرآنية",d:"دليل شامل لإدارة الحلقات، صالح لكل الأعمار والبلدان.",c:"#a0522d"}
+];
+const videos=[
+ {t:"شرح المقدمة الجزرية",d:"سلسلة محاضرات في شرح متن الجزرية في التجويد.",u:"https://youtube.com/playlist?list=PLJwKLPmg2XJI"},
+ {t:"دورة قراءة الإمام أبي جعفر المدني",d:"دروس الدورة كاملة في قائمة تشغيل واحدة.",u:"https://youtube.com/playlist?list=PLoyGyhstQckapzUe6Q2zHqoYemURnwB69"}
+];
+const go=(u,l)=>u?`<a class="btn" href="${u}">${l}</a>`:`<span class="soon">الرابط قريباً</span>`;
+document.getElementById('toolsGrid').innerHTML=tools.map(x=>`<article class="card">${x.i?`<a class="shot" href="${x.u}" tabindex="-1"><img src="img/${x.i}.jpg" alt="صورة من ${x.t}" loading="lazy"></a>`:''}<span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,'افتح الأداة')}</article>`).join('');
+document.getElementById('booksGrid').innerHTML=books.map(x=>`<article class="card book">${x.i?`<img class="cover" src="img/cover-${x.i}.jpg" alt="غلاف ${x.t}">`:`<div class="spine" style="--c:${x.c}">أنس عكيلة</div>`}<div style="display:flex;flex-direction:column;gap:10px"><h3>${x.t}</h3><p>${x.d}</p>${x.u?`<a class="btn" href="${x.u}">تحميل الكتاب</a>`:`<span class="soon">قريباً</span>`}</div></article>`).join('');
+document.getElementById('videosGrid').innerHTML=videos.map(x=>`<article class="card"><span class="tag">يوتيوب</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,'شاهد القائمة')}</article>`).join('');
+}
+</script>
+</body>
+</html>
