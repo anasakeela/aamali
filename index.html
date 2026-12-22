@@ -121,7 +121,11 @@ const tools=[
  {t:"تعلّم مع سمسوم وتوتة",d:"الحروف والأرقام بالعربية والإنجليزية، قصار السور والأدعية، قصص قبل النوم، ألعاب وتلوين للأطفال. يعمل بدون إنترنت.",tag:"للأطفال",u:"https://anasakeela.github.io/samsoom-tota",i:"samsoom"},
  {t:"موقع تبيان التعليمي",d:"موقع تعليم القرآن وتحفيظه للأعمار من 6 إلى 17 سنة.",tag:"تعليم القرآن",u:"https://tibyan-website.vercel.app",i:"tibyan"},
  {t:"المسلم الصغير",d:"منصة لحفظ القرآن كاملاً في سبعة مستويات، بمتابعة المعلمين وأولياء الأمور.",tag:"منصة تعليمية",u:"https://anasakeela.github.io/al-muslim-al-saghir",i:"muslim"},
- {t:"مُعين الباحث",d:"محاكي أسئلة لجنة المناقشة لرسائل الماجستير والدكتوراه.",tag:"للباحثين",u:"https://claude.ai/artifact/5hnr2GUYyXbz34JsWkycX7",i:"muin"}
+ {t:"مُعين الباحث",d:"محاكي أسئلة لجنة المناقشة لرسائل الماجستير والدكتوراه.",tag:"للباحثين",u:"https://claude.ai/artifact/5hnr2GUYyXbz34JsWkycX7",i:"muin"},
+ {t:"دَأْب",d:"متابعة العادات والمهام واليوميات، مع تحديات جماعية مع من تحب.",tag:"عادات ومهام",u:"https://anasakeela.github.io/daab",i:"daab"},
+ {t:"التقرير اليومي للحلقة",d:"اضغط على الطالب الذي عنده ملاحظة، فيجهز تقرير الحلقة للإرسال إلى أولياء الأمور.",tag:"للمحفّظين",u:"https://anasakeela.github.io/halaqa",i:"halaqa"},
+ {t:"الجولات الدعوية",d:"تسجيل الجولات الدعوية ومتابعتها لقسم الدعوة والإرشاد. الدخول للمشرفين فقط.",tag:"دعوة وإرشاد",u:"https://jawlat-gaza.github.io",i:"jawlat"},
+ {t:"اقرأ الفاتحة على أرواحهم",d:"صفحة صدقة جارية: سورة الفاتحة قراءةً واستماعاً على أرواح شهدائنا وموتانا.",tag:"صدقة جارية",u:"https://anasakeela.github.io/fatiha",i:"fatiha"}
 ];
 const books=[
  {t:"القول الأيسر في أصول قراءة الإمام أبي جعفر",d:"بروايتي ابن وردان وابن جماز من طريق الدرة المضية.",c:"#6b4423",i:"qawl"},
@@ -134,7 +138,7 @@ const videos=[
  {t:"دورة قراءة الإمام أبي جعفر المدني",d:"دروس الدورة كاملة في قائمة تشغيل واحدة.",u:"https://youtube.com/playlist?list=PLoyGyhstQckapzUe6Q2zHqoYemURnwB69"}
 ];
 const go=(u,l)=>u?`<a class="btn" href="${u}">${l}</a>`:`<span class="soon">الرابط قريباً</span>`;
-document.getElementById('toolsGrid').innerHTML=tools.map(x=>`<article class="card">${x.i?`<a class="shot" href="${x.u}" tabindex="-1"><img src="img/${x.i}.jpg?v=2" alt="صورة من ${x.t}" loading="lazy"></a>`:''}<span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,'افتح الأداة')}</article>`).join('');
+document.getElementById('toolsGrid').innerHTML=tools.map(x=>`<article class="card">${x.i?`<a class="shot" href="${x.u}" tabindex="-1"><img src="img/${x.i}.jpg?v=2" alt="صورة من ${x.t}" loading="lazy"></a>`:''}<span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,x.i==='fatiha'?'افتح الصفحة':'افتح الأداة')}</article>`).join('');
 document.getElementById('booksGrid').innerHTML=books.map(x=>`<article class="card book">${x.i?`<img class="cover" src="img/cover-${x.i}.jpg" alt="غلاف ${x.t}">`:`<div class="spine" style="--c:${x.c}">أنس عكيلة</div>`}<div style="display:flex;flex-direction:column;gap:10px"><h3>${x.t}</h3><p>${x.d}</p>${x.u?`<a class="btn" href="${x.u}">تحميل الكتاب</a>`:`<span class="soon">قريباً</span>`}</div></article>`).join('');
 document.getElementById('videosGrid').innerHTML=videos.map(x=>`<article class="card"><span class="tag">يوتيوب</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,'شاهد القائمة')}</article>`).join('');
 }
