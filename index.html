@@ -73,8 +73,8 @@ a{color:inherit}
 </style>
 <main>
 <section id="tools" class="band sec"><div class="wrap">
-  <h2>الأدوات</h2>
-  <p class="lead">أدوات مجانية لطلاب العلم والمعلّمين والأطفال.</p>
+  <h2>الأدوات والمواقع</h2>
+  <p class="lead">أدوات ومواقع مجانية لطلاب العلم والمعلّمين والأسرة والأطفال.</p>
   <div class="grid" id="toolsGrid"></div>
 </div></section>
 
@@ -113,9 +113,9 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:18px;backgroun
 <script>
 {
 const tools=[
- {t:"حفاظ التابعين",d:"سجلّ شرف لحفاظ القرآن الكريم في مدرسة التابعين الشرعية (ب): صور الحفاظ والساردين، وعددهم في كل مستوى.",tag:"جديد · حفظ القرآن",u:"https://huffaz-altabieen.github.io",i:"huffaz"},
- {t:"عائلة عكيلة",d:"شجرة العائلة وتاريخها وأعلامها وشهداؤها ووثائقها وأخبارها، ويمكن لأبناء العائلة الإضافة إليها.",tag:"جديد · عائلة",u:"https://akeela-family.github.io",i:"akeela"},
- {t:"سفرة",d:"دليل المطبخ: أكلات شرقية وغربية، وأفكار لما تبقّى في البيت بلا هدر. برمجة: أ. فاطمة محمد حمادة.",tag:"جديد · طبخ",u:"https://sufra-gaza.github.io",i:"sufra"},
+ {t:"حفاظ التابعين",d:"سجلّ شرف لحفاظ القرآن الكريم في مدرسة التابعين الشرعية (ب): صور الحفاظ والساردين، وعددهم في كل مستوى.",tag:"جديد · حفظ القرآن",u:"https://huffaz-altabieen.github.io",i:"huffaz",l:"افتح الموقع"},
+ {t:"عائلة عكيلة",d:"شجرة العائلة وتاريخها وأعلامها وشهداؤها ووثائقها وأخبارها، ويمكن لأبناء العائلة الإضافة إليها.",tag:"جديد · عائلة",u:"https://akeela-family.github.io",i:"akeela",l:"افتح الموقع"},
+ {t:"سفرة",d:"دليل المطبخ: أكلات شرقية وغربية، وأفكار لما تبقّى في البيت بلا هدر. برمجة: أ. فاطمة محمد حمادة.",tag:"جديد · طبخ",u:"https://sufra-gaza.github.io",i:"sufra",l:"افتح الموقع"},
  {t:"مصحف الحافظ",d:"مصحف المدينة التفاعلي للحفّاظ والطلاب: تلاوة بأصوات القرّاء، تفسير، معاني الكلمات، التكرار، اختبار الحفظ والمتشابهات.",tag:"جديد · للحفّاظ",u:"https://anasakeela.github.io/hafiz",i:"hafiz"},
  {t:"سباق العقول",d:"مسابقة بين اثنين عبر الإنترنت برمز غرفة، أو ضد الحاسوب: ديني وسيرة، علمي، تاريخ، جغرافيا وأعلام.",tag:"جديد · مسابقات",u:"https://anasakeela.github.io/sibaq",i:"sibaq"},
  {t:"تِبيان – منصة القراءات",d:"أوجه القراءات السبع لكل آية، مع علوم القراءات والمكتبة والأكاديمية.",tag:"القراءات",u:"https://anasakeela.github.io/qiraat",i:"qiraat"},
@@ -143,7 +143,7 @@ const videos=[
  {t:"دورة قراءة الإمام أبي جعفر المدني",d:"دروس الدورة كاملة في قائمة تشغيل واحدة.",u:"https://youtube.com/playlist?list=PLoyGyhstQckapzUe6Q2zHqoYemURnwB69"}
 ];
 const go=(u,l)=>u?`<a class="btn" href="${u}">${l}</a>`:`<span class="soon">الرابط قريباً</span>`;
-document.getElementById('toolsGrid').innerHTML=tools.map(x=>`<article class="card">${x.i?`<a class="shot" href="${x.u}" tabindex="-1"><img src="img/${x.i}.jpg?v=2" alt="صورة من ${x.t}" loading="lazy"></a>`:''}<span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,x.i==='fatiha'?'افتح الصفحة':'افتح الأداة')}</article>`).join('');
+document.getElementById('toolsGrid').innerHTML=tools.map(x=>`<article class="card">${x.i?`<a class="shot" href="${x.u}" tabindex="-1"><img src="img/${x.i}.jpg?v=2" alt="صورة من ${x.t}" loading="lazy"></a>`:''}<span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,x.i==='fatiha'?'افتح الصفحة':(x.l||'افتح الأداة'))}</article>`).join('');
 document.getElementById('booksGrid').innerHTML=books.map(x=>`<article class="card book">${x.i?`<img class="cover" src="img/cover-${x.i}.jpg" alt="غلاف ${x.t}">`:`<div class="spine" style="--c:${x.c}">أنس عكيلة</div>`}<div style="display:flex;flex-direction:column;gap:10px"><h3>${x.t}</h3><p>${x.d}</p>${x.u?`<a class="btn" href="${x.u}">تحميل الكتاب</a>`:`<span class="soon">قريباً</span>`}</div></article>`).join('');
 document.getElementById('videosGrid').innerHTML=videos.map(x=>`<article class="card"><span class="tag">يوتيوب</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,'شاهد القائمة')}</article>`).join('');
 }
