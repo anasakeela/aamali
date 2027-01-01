@@ -82,6 +82,7 @@ a{color:inherit}
   <h2>الكتب</h2>
   <p class="lead">مؤلفاتي في القراءات والتجويد وتعليم القرآن.</p>
   <div class="grid" id="booksGrid"></div>
+  <p class="lead" style="margin-top:18px"><a href="https://anasakeela.github.io/kutub/">صفحة الكتب كاملة مع روابط القراءة والتحميل ←</a> · <a href="https://anasakeela.github.io/qiraat/#muallafat">إصدارات منصة تبيان ←</a></p>
 </div></section>
 
 <section id="videos" class="band sec"><div class="wrap">
@@ -133,8 +134,9 @@ const tools=[
  {t:"حين تنحني التيجان",d:"موقع قصصي تفاعلي بالعربية، من عشر حلقات في عالم الممالك.",tag:"قصة تفاعلية"}
 ];
 const books=[
- {t:"القول الأيسر في أصول قراءة الإمام أبي جعفر",d:"بروايتي ابن وردان وابن جماز من طريق الدرة المضية.",c:"#6b4423",i:"qawl"},
+ {t:"القول الأيسر في أصول قراءة الإمام أبي جعفر",d:"بروايتي ابن وردان وابن جماز من طريق الدرة المضية.",c:"#6b4423",i:"qawl",u:"https://drive.google.com/uc?export=download&id=1kFM2V2O8QUb4bpmHi7B4upmYYZG65vBW"},
  {t:"بغية الطلاب في ضبط وشرح متن تحفة الأطفال",d:"شرح تعليمي لتحفة الأطفال برواية حفص من طريق الشاطبية.",c:"#b5741c",i:"bughya",u:"https://anasakeela.github.io/qiraat/bughyat-al-tullab.pdf"},
+{t:"تحفيظ القرآن الكريم في قطاع غزة: مشكلات وحلول",d:"واقع حلقات التحفيظ في غزة ومشكلاتها التنظيمية والإدارية، مع حلول مقترحة.",c:"#7a5230",i:"tahfiz",u:"https://www.noor-book.com/info8xq",b:"افتح الكتاب"},
  {t:"تحفة المحفّظين فيما لا يسع معلم القرآن جهله",d:"مرجع جامع مختصر لمعلّم القرآن: تحفيظ وتجويد وتربية وإدارة.",c:"#8a5a2b",i:"tuhfat"},
  {t:"إدارة الحلقات القرآنية",d:"دليل شامل لإدارة الحلقات، صالح لكل الأعمار والبلدان.",c:"#a0522d"}
 ];
@@ -144,7 +146,7 @@ const videos=[
 ];
 const go=(u,l)=>u?`<a class="btn" href="${u}">${l}</a>`:`<span class="soon">الرابط قريباً</span>`;
 document.getElementById('toolsGrid').innerHTML=tools.map(x=>`<article class="card">${x.i?`<a class="shot" href="${x.u}" tabindex="-1"><img src="img/${x.i}.jpg?v=2" alt="صورة من ${x.t}" loading="lazy"></a>`:''}<span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,x.i==='fatiha'?'افتح الصفحة':(x.l||'افتح الأداة'))}</article>`).join('');
-document.getElementById('booksGrid').innerHTML=books.map(x=>`<article class="card book">${x.i?`<img class="cover" src="img/cover-${x.i}.jpg" alt="غلاف ${x.t}">`:`<div class="spine" style="--c:${x.c}">أنس عكيلة</div>`}<div style="display:flex;flex-direction:column;gap:10px"><h3>${x.t}</h3><p>${x.d}</p>${x.u?`<a class="btn" href="${x.u}">تحميل الكتاب</a>`:`<span class="soon">قريباً</span>`}</div></article>`).join('');
+document.getElementById('booksGrid').innerHTML=books.map(x=>`<article class="card book">${x.i?`<img class="cover" src="img/cover-${x.i}.jpg" alt="غلاف ${x.t}">`:`<div class="spine" style="--c:${x.c}">أنس عكيلة</div>`}<div style="display:flex;flex-direction:column;gap:10px"><h3>${x.t}</h3><p>${x.d}</p>${x.u?`<a class="btn" href="${x.u}" target="_blank" rel="noopener">${x.b||"تحميل الكتاب"}</a>`:`<span class="soon">قريباً</span>`}</div></article>`).join('');
 document.getElementById('videosGrid').innerHTML=videos.map(x=>`<article class="card"><span class="tag">يوتيوب</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,'شاهد القائمة')}</article>`).join('');
 }
 </script>
