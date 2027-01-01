@@ -146,7 +146,7 @@ const videos=[
  {t:"دورة قراءة الإمام أبي جعفر المدني",d:"دروس الدورة كاملة في قائمة تشغيل واحدة.",u:"https://youtube.com/playlist?list=PLoyGyhstQckapzUe6Q2zHqoYemURnwB69"}
 ];
 const go=(u,l)=>u?`<a class="btn" href="${u}">${l}</a>`:`<span class="soon">الرابط قريباً</span>`;
-document.getElementById('toolsGrid').innerHTML=tools.map(x=>`<article class="card">${x.i?`<a class="shot" href="${x.u}" tabindex="-1"><img src="img/${x.i}.jpg?v=2" alt="صورة من ${x.t}" loading="lazy"></a>`:''}<span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,x.i==='fatiha'?'افتح الصفحة':(x.l||'افتح الأداة'))}</article>`).join('');
+document.getElementById('toolsGrid').innerHTML=tools.map(x=>`<article class="card">${x.i?`<a class="shot" href="${x.u}" tabindex="-1"><img src="img/${x.i}.jpg?v=3" alt="صورة من ${x.t}" loading="lazy"></a>`:''}<span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,x.i==='fatiha'?'افتح الصفحة':(x.l||'افتح الأداة'))}</article>`).join('');
 document.getElementById('booksGrid').innerHTML=books.map(x=>`<article class="card book">${x.i?`<img class="cover" src="img/cover-${x.i}.jpg" alt="غلاف ${x.t}">`:`<div class="spine" style="--c:${x.c}">أنس عكيلة</div>`}<div style="display:flex;flex-direction:column;gap:10px"><h3>${x.t}</h3><p>${x.d}</p>${x.u?`<a class="btn" href="${x.u}" target="_blank" rel="noopener">${x.b||"تحميل الكتاب"}</a>`:`<span class="soon">قريباً</span>`}</div></article>`).join('');
 document.getElementById('videosGrid').innerHTML=videos.map(x=>`<article class="card"><span class="tag">يوتيوب</span><h3>${x.t}</h3><p>${x.d}</p>${go(x.u,'شاهد القائمة')}</article>`).join('');
 }
